@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "《小兒功用》一卷（哈佛燕京圖書館藏，1890 年上海美華書館本，DRS 428688387）轉錄 / Xiao er gong yong, 1 juan (Shanghai, 1890). Transcription of the Harvard-Yenching Library copy",
+  "title": "《小兒功用》一卷(哈佛燕京圖書館藏,1890 年上海美華書館本,DRS 428688387)轉錄 / Xiao er gong yong, 1 juan (Shanghai, 1890). Transcription of the Harvard-Yenching Library copy",
   "version": "0.2.0",
   "message": "Cite this transcription version and its source canvas or column identifier.",
   "authors": [
@@ -21,6 +21,30 @@
         }
       ],
       "url": "https://id.lib.harvard.edu/alma/990094318280203941/catalog"
+    }
+  ],
+  "keywords": [
+    "宗教史",
+    "書籍史",
+    "兒童史",
+    "晚清",
+    "基督教",
+    "白話文",
+    "小兒功用",
+    "History of religion",
+    "Book history",
+    "History of childhood",
+    "Late Qing",
+    "Christianity in China",
+    "Vernacular Chinese",
+    "Xiao er gong yong"
+  ],
+  "doi": "10.5281/zenodo.25650683",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25650682",
+      "description": "Zenodo series DOI for all versions"
     }
   ]
 }
