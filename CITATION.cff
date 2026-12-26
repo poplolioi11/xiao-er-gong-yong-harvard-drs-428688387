@@ -1,0 +1,26 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《小兒功用》一卷（哈佛燕京圖書館藏，1890 年上海美華書館本，DRS 428688387）轉錄 / Xiao er gong yong, 1 juan (Shanghai, 1890). Transcription of the Harvard-Yenching Library copy",
+  "version": "0.2.0",
+  "message": "Cite this transcription version and its source canvas or column identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "references": [
+    {
+      "type": "catalogue",
+      "title": "小兒功用, 1卷 (1890). Harvard-Yenching Library catalogue record",
+      "authors": [
+        {
+          "name": "Harvard-Yenching Library"
+        }
+      ],
+      "url": "https://id.lib.harvard.edu/alma/990094318280203941/catalog"
+    }
+  ]
+}

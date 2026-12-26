@@ -1,2 +1,9 @@
-# xiao-er-gong-yong-harvard-drs-428688387
-《小兒功用》一卷（哈佛燕京圖書館藏，1890 年上海美華書館本，DRS 428688387）轉錄 · 依館藏原件轉錄與逐幅 AI 覆核
+# 《小兒功用》一卷（哈佛燕京圖書館藏，1890 年上海美華書館本，DRS 428688387）轉錄 / Xiao er gong yong, 1 juan (Shanghai, 1890). Transcription of the Harvard-Yenching Library copy
+
+《小兒功用》一卷，光緒十六年（1890）上海美華書館擺印。故事始於英國桑屯鎭的鐘聲，寫馬先生和鎭民談孩子如何改變大人的生活，以《馬太》十八章三節作結。這份轉錄可供比對晚清白話敘事、兒童觀與基督教譯語。資料涵蓋哈佛燕京圖書館藏本 68 幅、628 欄，附原字版、閱讀版及逐欄定位。經兩次獨立 AI 讀圖和逐幅回圖覆核，保留 97 筆疑讀與 10 筆缺口，尚未經人工通校。
+
+Printed in Shanghai in 1890, Xiao er gong yong opens with bells ringing in an English town. Mr Ma and his neighbours discuss how children shape the lives of adults. The story closes with Matthew 18:3. This edition supports research on late Qing vernacular narrative, childhood and Chinese Christian vocabulary. It links 628 columns across all 68 canvases of the Harvard-Yenching Library copy to a diplomatic text and a reading text. Two independent AI readings and a review against each image leave 97 uncertainty records and 10 gaps. Full human collation remains outstanding.
+
+`text.txt` 逐幅逐欄保留原字。`text-reading.txt` 供順讀，仍可依頁籤對回原圖。`document.json`、`text.tei.xml` 與 `source-annotations.tsv` 保存欄錨及原書標記。來源、方法、權利與引用分見 NOTES.md、METHODS.md、RIGHTS.md、CITATION.cff。檔案雜湊見 SHA256SUMS。
+
+Use `text.txt` for the diplomatic transcription and `text-reading.txt` for the reading view. JSON, TEI and TSV locate text and marks in the source. See the accompanying Notes, Methods and Rights documents, CITATION.cff and SHA256SUMS for provenance, reuse, citation and integrity.
